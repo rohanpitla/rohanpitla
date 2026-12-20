@@ -1,14 +1,9 @@
-# Rohan Pitla
+I build AI agents that text back a small business's missed calls, and I spend most of my time on the unglamorous part: making them safe to trust with a client's accounts and customers.
 
-I build and run AI systems for small businesses in Dallas–Fort Worth through Setova, my one-person automation agency. CS at UT Dallas, graduating May 2027.
+**[vault-secured-agent](https://github.com/rohanpitla/vault-secured-agent)**: every client's keys live in HashiCorp Vault. A leaked token reaches one client for at most 15 minutes, and a stolen login file is useless anywhere but the agent's own address. CI attacks a real Vault on every push to prove it. Built and tested, not deployed yet.
 
-Most of my work is SMS agents that answer for a business when it misses a call, built so one client's leaked key can't reach another client's data.
+**[dictate-mac](https://github.com/rohanpitla/dictate-mac)**: tap a key, talk, and clean text appears wherever you're typing. Whisper and a small LLM run on the Mac itself, so nothing leaves the machine.
 
-### Featured
-
-- **[vault-secured-agent](https://github.com/rohanpitla/vault-secured-agent)**: missed-call SMS agent with every client's keys in HashiCorp Vault (per-client AppRole, 15-minute tokens, audit log). CI runs an isolation test against a real Vault on every push. Built and tested, not deployed.
-- **[dictate-mac](https://github.com/rohanpitla/dictate-mac)**: local macOS dictation. Whisper on Apple Silicon plus a local LLM for cleanup, falls back to the raw transcript, tracks p50/p95 latency per stage. Nothing leaves the Mac.
-
-Previously AI Automation Intern at Anagha Technosoft. I lead AI agent workshops for Illuminate STEM. I build with Claude Code.
+I run Setova, a one-person AI automation shop in Dallas, and teach agent-building workshops for a local STEM nonprofit.
 
 [LinkedIn](https://www.linkedin.com/in/rohan-pitla/) · rohanpitla@gmail.com
