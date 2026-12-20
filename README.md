@@ -1,9 +1,9 @@
-I build AI agents that text back a small business's missed calls, and I spend most of my time on the unglamorous part: making them safe to trust with a client's accounts and customers.
+I build AI systems for small businesses: agents that talk to customers, pipelines that read and route the work, search over a company's own documents, and models that run on-device. The part I care most about is what makes them safe to put inside a real business: scoped credentials, guardrails, audit logs, and tests that try to break them.
 
-**[vault-secured-agent](https://github.com/rohanpitla/vault-secured-agent)**: every client's keys live in HashiCorp Vault. A leaked token reaches one client for at most 15 minutes, and a stolen login file is useless anywhere but the agent's own address. CI attacks a real Vault on every push to prove it. Built and tested, not deployed yet.
+**[vault-secured-agent](https://github.com/rohanpitla/vault-secured-agent)**: multi-tenant agent infrastructure where every client's keys live in HashiCorp Vault. A leaked token reaches one client for at most 15 minutes, a stolen login file is useless off the agent's own address, and the model never sees a key. CI attacks a real Vault and deploys the full stack on every push. Built and tested, not deployed yet.
 
-**[dictate-mac](https://github.com/rohanpitla/dictate-mac)**: tap a key, talk, and clean text appears wherever you're typing. Whisper and a small LLM run on the Mac itself, so nothing leaves the machine.
+**[dictate-mac](https://github.com/rohanpitla/dictate-mac)**: speech-to-text that runs entirely on a Mac. Whisper on Apple Silicon (MLX), a local LLM for cleanup with guardrails that fall back to the raw transcript, and p50/p95 latency for every stage. Nothing leaves the machine.
 
-I run Setova, a one-person AI automation shop in Dallas, and teach agent-building workshops for a local STEM nonprofit.
+Through Setova, my AI automation company in Dallas, I design, build and run these systems for clients. I also teach agent-building workshops for a local STEM nonprofit. I work AI-native: I direct Claude Code with my own Python and review what it writes.
 
 [LinkedIn](https://www.linkedin.com/in/rohan-pitla/) · rohanpitla@gmail.com
