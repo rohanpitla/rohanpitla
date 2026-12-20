@@ -12,4 +12,4 @@ Most of my work is SMS agents that answer for a business when it misses a call, 
 
 Previously AI Automation Intern at Anagha Technosoft. I lead AI agent workshops for Illuminate STEM. I build with Claude Code.
 
-rohanpitla@gmail.com
+[LinkedIn](https://www.linkedin.com/in/rohan-pitla/) · rohanpitla@gmail.com
